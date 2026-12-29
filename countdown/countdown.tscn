@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bn2lm45rsgjqn"]
+
+[ext_resource type="Script" uid="uid://d84fhdq7etd" path="res://countdown/Countdown.cs" id="1_kilsm"]
+
+[node name="CountDown" type="Node" unique_id=1442400379]
+script = ExtResource("1_kilsm")
