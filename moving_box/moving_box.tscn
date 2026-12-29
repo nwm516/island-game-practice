@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://jd5e8mqfh0pr"]
 
 [ext_resource type="Script" uid="uid://c0spp41lmxfbt" path="res://moving_box/BoxMover.cs" id="1_g3ydf"]
+[ext_resource type="Script" uid="uid://br08gd81127b3" path="res://moving_box/CameraAimer.cs" id="2_bni23"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_2k647"]
 
@@ -12,5 +13,6 @@ script = ExtResource("1_g3ydf")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=131694034]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+script = ExtResource("2_bni23")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=766007639]
