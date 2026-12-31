@@ -13,6 +13,15 @@ I started on 28 December 2026 with experience in Java, TypeScript, React, and Py
 | [Countdown](countdown/Countdown.cs) | A timer runs down on screen, then says time's up | A round ending |
 | [Lead zone](moving_box/lead_zone/LeadZone.cs) | The box enters an area, which shows a message and starts a timer | An islander setting off a trap |
 
+## Current State (31.12.2026)
+Overlap and Countdown test
+
+
+https://github.com/user-attachments/assets/c0d4327c-7573-4875-9b75-963b963667b7
+
+
+
+
 ## C# and Godot ideas in here
 
 - **Frame-independent movement:** multiplying by `delta`, so speed doesn't depend on the frame rate.
