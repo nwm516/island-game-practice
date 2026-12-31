@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cysela3mpyt5e"]
+
+[ext_resource type="Script" uid="uid://c5314565fm8et" path="res://stage1a/Banker.cs" id="1_a4drm"]
+[ext_resource type="Script" uid="uid://br08gd81127b3" path="res://moving_box/CameraAimer.cs" id="2_4tbv3"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_a4drm"]
+
+[node name="Stage1a" type="Node3D" unique_id=628246296]
+
+[node name="Banker" type="Node3D" parent="." unique_id=1507628295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+script = ExtResource("1_a4drm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Banker" unique_id=96398389]
+mesh = SubResource("CapsuleMesh_a4drm")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1975334054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+script = ExtResource("2_4tbv3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1078955529]

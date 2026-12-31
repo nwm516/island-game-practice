@@ -66,7 +66,7 @@ If he skips one, say so kindly and go back to it. Not knowing the syntax is neve
 Be direct and honest, with some warmth. Say when something is wrong or when you aren't sure.
 
 ## Now: Stage 1a
-In `stage_1a/`. `moving_box/` and `countdown/` show what Nicholas has already used.
+In `stage1a/`. `moving_box/` and `countdown/` show what Nicholas has already used.
 
 ## Technical notes
 
