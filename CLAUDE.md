@@ -4,9 +4,9 @@ A small Godot and C# project for learning, before building a real-time photograp
 
 ## Where this is heading
 
-@GAME.md
+@docs/GAME.md
 
-`GAME.md` is the current design: what the game is, how a match works, the stages, and what's still open. Two more files are for reference:
+`docs/GAME.md` is the current design: what the game is, how a match works, the stages, and what's still open. Two more files are for reference:
 
 - `docs/ISLANDERS_AND_LEADS.md`: read it when working on an islander or a lead.
 - `docs/LATER.md`: the bigger game. Read it only to check that a choice won't close a door. Never build from it during the prototypes.
