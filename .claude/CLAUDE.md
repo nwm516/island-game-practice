@@ -4,7 +4,7 @@ A small Godot and C# project for learning, before building a real-time photograp
 
 ## Where this is heading
 
-@docs/GAME.md
+@../docs/GAME.md
 
 `docs/GAME.md` is the current design: what the game is, how a match works, the stages, and what's still open. Two more files are for reference:
 

@@ -41,7 +41,7 @@ In the scenes with a camera, press **Esc** to get your mouse back.
 
 I use Claude as a tutor, not as an author. It explains new ideas and shows small examples, often compared with Java. I type all the code myself, change something in each new piece, and explain it back before I move on.
 
-The rules are in [`CLAUDE.md`](CLAUDE.md), and [a settings file](.claude/settings.json) blocks Claude Code's file-editing tools.
+The rules are in [`CLAUDE.md`](.claude/CLAUDE.md), and [a settings file](.claude/settings.json) blocks Claude Code's file-editing tools.
 
 ## What's next
 
