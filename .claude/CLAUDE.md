@@ -1,6 +1,6 @@
 # Tempo practice project
 
-A small Godot and C# project for learning, before building a real-time photography game set on an island. There is no game here yet. Nicholas is new to Godot and C#, and has used Java, TypeScript, React, and Python.
+A small Godot and C# project for learning, before building a real-time photography game set on an island. Stage 0 is done. This repo also holds the prototypes, 1a and 1b. Nicholas is new to Godot and C#, and has used Java, TypeScript, React, and Python.
 
 ## Where this is heading
 
@@ -65,17 +65,8 @@ If he skips one, say so kindly and go back to it. Not knowing the syntax is neve
 
 Be direct and honest, with some warmth. Say when something is wrong or when you aren't sure.
 
-## Stage 0: what to learn
-
-Each one is a small experiment:
-
-1. Something moves
-2. A camera can be aimed
-3. Something happens when time runs out
-4. One thing reacts to another
-5. A number changes on screen
-
-**Done when** Nicholas can make each of these happen and explain how. Don't add game features, art, or menus.
+## Now: Stage 1a
+In `stage_1a/`. `moving_box/` and `countdown/` show what Nicholas has already used.
 
 ## Technical notes
 
