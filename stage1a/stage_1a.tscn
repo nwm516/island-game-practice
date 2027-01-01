@@ -2,8 +2,15 @@
 
 [ext_resource type="Script" uid="uid://c5314565fm8et" path="res://stage1a/Banker.cs" id="1_a4drm"]
 [ext_resource type="Script" uid="uid://br08gd81127b3" path="res://moving_box/CameraAimer.cs" id="2_4tbv3"]
+[ext_resource type="Script" uid="uid://dgyjl3jjl6fmo" path="res://stage1a/Beehive.cs" id="3_71yo7"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_a4drm"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7aa71"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_65lag"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_7e536"]
 
 [node name="Stage1a" type="Node3D" unique_id=628246296]
 
@@ -14,8 +21,27 @@ script = ExtResource("1_a4drm")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Banker" unique_id=96398389]
 mesh = SubResource("CapsuleMesh_a4drm")
 
+[node name="BankerArea" type="Area3D" parent="Banker" unique_id=1869610166]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Banker/BankerArea" unique_id=1760733063]
+shape = SubResource("CapsuleShape3D_7aa71")
+
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1975334054]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
 script = ExtResource("2_4tbv3")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1078955529]
+
+[node name="Beehive" type="Area3D" parent="." unique_id=1012203607]
+script = ExtResource("3_71yo7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Beehive" unique_id=467409029]
+shape = SubResource("SphereShape3D_65lag")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Beehive" unique_id=715526239]
+mesh = SubResource("SphereMesh_7e536")
+
+[node name="BeehiveLabel" type="Label" parent="Beehive" unique_id=1803307750]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 48

@@ -1,5 +1,4 @@
 using Godot;
-using System;
 
 public partial class Banker : Node3D
 {
@@ -19,5 +18,11 @@ public partial class Banker : Node3D
 			}
 		}
 		
+	}
+
+	public void React()
+	{
+		_isWalking = false;
+		RotateZ(0.5f);
 	}
 }
