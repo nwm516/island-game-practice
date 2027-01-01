@@ -3,6 +3,7 @@ using Godot;
 public partial class Banker : Node3D
 {
 	private bool _isWalking = true;
+	public bool IsReacting { get; private set; }
 	
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
@@ -23,6 +24,7 @@ public partial class Banker : Node3D
 	public void React()
 	{
 		_isWalking = false;
+		IsReacting = true;
 		RotateZ(0.5f);
 	}
 }

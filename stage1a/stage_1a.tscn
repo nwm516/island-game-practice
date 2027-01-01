@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c5314565fm8et" path="res://stage1a/Banker.cs" id="1_a4drm"]
 [ext_resource type="Script" uid="uid://br08gd81127b3" path="res://moving_box/CameraAimer.cs" id="2_4tbv3"]
 [ext_resource type="Script" uid="uid://dgyjl3jjl6fmo" path="res://stage1a/Beehive.cs" id="3_71yo7"]
+[ext_resource type="Script" uid="uid://crfhlcdwjpjv4" path="res://stage1a/Shutter.cs" id="4_lmje6"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_a4drm"]
 
@@ -15,7 +16,7 @@
 [node name="Stage1a" type="Node3D" unique_id=628246296]
 
 [node name="Banker" type="Node3D" parent="." unique_id=1507628295]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 0)
 script = ExtResource("1_a4drm")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Banker" unique_id=96398389]
@@ -44,4 +45,13 @@ mesh = SubResource("SphereMesh_7e536")
 [node name="BeehiveLabel" type="Label" parent="Beehive" unique_id=1803307750]
 offset_right = 40.0
 offset_bottom = 23.0
+theme_override_font_sizes/font_size = 48
+
+[node name="Shutter" type="Node" parent="." unique_id=2030020835]
+script = ExtResource("4_lmje6")
+
+[node name="PhotoLabel" type="Label" parent="Shutter" unique_id=890946590]
+offset_top = 80.0
+offset_right = 40.0
+offset_bottom = 147.0
 theme_override_font_sizes/font_size = 48
